@@ -6,3 +6,4 @@ Para utilizar o git é preciso primeiro ter uma conta no git, E logo após isso 
 (git commit -M) - Ele serve para nomear o meu arquivo e dizer em qual versão ele está
 (git push) - Ele sobe os arquivos pro git.
 
+
